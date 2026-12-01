@@ -1,0 +1,17 @@
+.claude/
+CLAUDE.md
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+dist/
+.logs/
+*.log
+.DS_Store
+first_demo/results/
+
+.runtime/
+*.tsbuildinfo
